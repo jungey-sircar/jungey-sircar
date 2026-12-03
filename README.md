@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Eric Rai — Master's in Information Technology | GitHub Profile Banner" width="100%" />
+<img src="./assets/hero-banner.svg" alt="Eric Rai" width="100%" />
 
 <br/>
 
